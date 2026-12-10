@@ -1,0 +1,17 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+.env
+.env
+traces/
+Reports/
+allure-results/
+allure-report*/
+.playwright-mcp/
+**/storageState.json
+**/WebOrderState.json
+loggedin.json
+LoginAuth.json
+eslint-report.html
+config.json

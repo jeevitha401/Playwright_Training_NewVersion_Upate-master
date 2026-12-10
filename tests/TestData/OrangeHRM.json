@@ -1,0 +1,30 @@
+[
+    {
+      "test_case": "TC1",
+      "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+      "name": "Admin", 
+      "password": "admin123",
+      "exp_result":"Dashboard"
+    },
+    { 
+        "test_case": "TC2",
+         "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "name": "Admin", 
+        "password": "admin123",
+        "exp_result":"Dashboard"
+      },
+      { 
+        "test_case": "TC3",
+        "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "name": "Admin", 
+        "password": "admin123",
+        "exp_result":"Dashboard"
+      },
+      { 
+        "test_case": "TC4",
+        "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "name": "Admin",
+        "password": "admin123",
+        "exp_result":"Dashboard"
+      }
+  ]

@@ -1,0 +1,192 @@
+[
+    {  
+	"TestCaseID": "TC1",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"anha@12345",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"anha@12345"
+},
+{  
+	"TestCaseID": "TC2",
+    "userrole": "",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Required"
+},
+{  
+	"TestCaseID": "TC3",
+    "userrole": "Admin",
+    "empName":"",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Required"
+},
+{  
+	"TestCaseID": "TC4",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "",
+    "Username":"siri@123",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Required"
+},
+{  
+	"TestCaseID": "TC5",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Required"
+},
+{  
+	"TestCaseID": "TC6",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri4",
+    "Password":"Sireesha@12345",
+    "ConfirmPassword":"Sireesha@12345",
+    "Result":"Strongest"
+},
+{  
+	"TestCaseID": "TC7",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Required"
+},
+{  
+	"TestCaseID": "TC8",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"",
+    "Result":"Passwords do not match"
+},
+{  
+	"TestCaseID": "TC9",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Should be at least 5 characters"
+},
+{  
+	"TestCaseID": "TC10",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri@1",
+    "ConfirmPassword":"Siri@1",
+    "Result":"Should have at least 7 characters"
+},
+{  
+	"TestCaseID": "TC11",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Sireesha",
+    "ConfirmPassword":"Sireesha",
+    "Result":"Your password must contain minimum 1 number"
+},
+{  
+	"TestCaseID": "TC12",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@12356",
+    "Result":"Passwords do not match"
+},
+{  
+	"TestCaseID": "TC13",
+    "userrole": "ESS",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123456",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"siri@123456"
+},
+{  
+	"TestCaseID": "TC14",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Disabled",
+    "Username":"siri@1234567",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"siri@1234567"
+},
+{  
+	"TestCaseID": "TC15",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@1234",
+    "Password":"Siri@1235",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Already exists"
+},
+{  
+	"TestCaseID": "TC16",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri@123",
+    "Password":"Siri3",
+    "ConfirmPassword":"Siri@1235",
+    "Result":"Very Weak"
+},
+{  
+	"TestCaseID": "TC17",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri2",
+    "Password":"Siri12345",
+    "ConfirmPassword":"Siri12345",
+    "Result":"Weak"
+},
+{  
+	"TestCaseID": "TC18",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri1",
+    "Password":"Sir@123",
+    "ConfirmPassword":"Siri@123",
+    "Result":"Better"
+},
+{  
+	"TestCaseID": "TC19",
+    "userrole": "Admin",
+    "empName":"A",
+    "status": "Enabled",
+    "Username":"siri",
+    "Password":"Sireesha@1",
+    "ConfirmPassword":"Sireesha@1",
+    "Result":"Strong"
+}
+]
